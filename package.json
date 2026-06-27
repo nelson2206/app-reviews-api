@@ -1,0 +1,13 @@
+{
+  "name": "app-reviews-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend serverless (Vercel) para scraping de reseñas de Google Play. MBC Perú.",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "google-play-scraper": "^10.1.3"
+  }
+}
